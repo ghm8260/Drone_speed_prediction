@@ -1,0 +1,11 @@
+{
+  "rpm": 24000,
+  "prop_diameter_in": 9,
+  "prop_pitch_in": 6,
+  "blade_count": 2,
+  "static_thrust_per_motor_g": 4126,
+  "num_motors": 4,
+  "weight_kg": 5,
+  "CdA_m2": 0.01,
+  "cda_sensitivity_list": [0.001, 0.005, 0.01, 0.015, 0.002]
+}
